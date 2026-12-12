@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "updatedAt":  "2026-12-12T17:08:49Z",
+    "updatedAt":  "2026-12-12T17:10:18Z",
     "packs":  [
                   {
                       "id":  "main",
@@ -37,7 +37,7 @@
                   {
                       "id":  "hbm",
                       "name":  "HBM 328",
-                      "description":  "HBM Nuclear Tech и Mekanism Community Edition на 1.7.10, 17 модов",
+                      "description":  "HBM Nuclear Tech и Mekanism Community Edition на 1.7.10",
                       "version":  "2026.12.12-2",
                       "manifest":  "packs/hbm/2026.12.12-2/manifest.json",
                       "minLauncher":  "0.1.0",
