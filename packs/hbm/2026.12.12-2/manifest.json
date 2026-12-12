@@ -1,0 +1,205 @@
+{
+    "schema":  1,
+    "id":  "hbm",
+    "name":  "HBM 328",
+    "version":  "2026.12.12-2",
+    "mc":  "1.7.10",
+    "loader":  {
+                   "type":  "forge",
+                   "version":  "10.13.4.1614"
+               },
+    "java":  {
+                 "major":  8,
+                 "args":  [
+                              "-XX:+UseConcMarkSweepGC",
+                              "-XX:+CMSParallelRemarkEnabled",
+                              "-XX:MaxMetaspaceSize=512m",
+                              "-XX:+DisableExplicitGC",
+                              "-Dfile.encoding=UTF-8"
+                          ]
+             },
+    "memory":  {
+                   "minMb":  4096,
+                   "defaultMb":  6144,
+                   "maxMb":  10240
+               },
+    "server":  null,
+    "layers":  [
+                   {
+                       "kind":  "file",
+                       "path":  "mods/+unimixins-all-1.7.10-0.3.1.jar",
+                       "sha256":  "ad0ea4f92daf7bf7ec5c10e16258425e47929126954aea5d80df69ce26cd7318",
+                       "size":  5519796,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/ad0ea4f92daf7bf7ec5c10e16258425e47929126954aea5d80df69ce26cd7318.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/1.7.10/CodeChickenLib-1.7.10-1.1.3.141-universal.jar",
+                       "sha256":  "49131e1960b8a968bdaf7806e595a73a9e96f7db1c128aaeb7b25a6a13c2788c",
+                       "size":  311450,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/49131e1960b8a968bdaf7806e595a73a9e96f7db1c128aaeb7b25a6a13c2788c.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/1.7.10/ForgeMultipart-1.7.10-1.1.2.331-universal.jar",
+                       "sha256":  "ca23ac5a138e4fb239c1343960465cf5a958cc238516f54be9f1831f3751bd69",
+                       "size":  879440,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/ca23ac5a138e4fb239c1343960465cf5a958cc238516f54be9f1831f3751bd69.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/BetterBuildersWands-0.8.1-1.7.10r92+aec06c3.jar",
+                       "sha256":  "3451a1ffc42159e87ba4f15bdc6aeafb336ebb40f5c40f5a839ac9e4378218bc",
+                       "size":  59896,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/3451a1ffc42159e87ba4f15bdc6aeafb336ebb40f5c40f5a839ac9e4378218bc.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/CodeChickenCore-1.7.10-1.0.7.48-universal.jar",
+                       "sha256":  "98b33b39c05e83fe76d7bfedda76db686acccd53c0e996c11da75838b15a1399",
+                       "size":  143985,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/98b33b39c05e83fe76d7bfedda76db686acccd53c0e996c11da75838b15a1399.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/EasyLAN-forge-1.7.10-v1.6.jar",
+                       "sha256":  "a2262f269116d946bd9c2b99aa3521de7d773a3853951b5e850f55d266daa3cc",
+                       "size":  107937,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/a2262f269116d946bd9c2b99aa3521de7d773a3853951b5e850f55d266daa3cc.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/fastcraft-1.25.jar",
+                       "sha256":  "11e974ac0a0bbe1ed63eb4d0f8ecce5245e77dde8aefd78ee3c95f49b3c3c31d",
+                       "size":  183482,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/11e974ac0a0bbe1ed63eb4d0f8ecce5245e77dde8aefd78ee3c95f49b3c3c31d.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/FpsReducer-mc1.7.10-1.10.3.jar",
+                       "sha256":  "2915ea69cc612bf045619917f678c9fb58dc1b37d7e04c932f663a58a397c516",
+                       "size":  44091,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/2915ea69cc612bf045619917f678c9fb58dc1b37d7e04c932f663a58a397c516.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/HBM-NTM-.1.0.27_X5853_H261.jar",
+                       "sha256":  "8d7b4a521abea8bae6733353b21d9c5427a1730e2a530967f9a515a3a8ddfa60",
+                       "size":  105062095,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/8d7b4a521abea8bae6733353b21d9c5427a1730e2a530967f9a515a3a8ddfa60.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/itemscroller-1.7.10-0.12.0-alpha.1.jar",
+                       "sha256":  "f0e2ad0e7329088e145f4582af40ab3f2fcc2d155e9fa7b7220a4450ff042a7b",
+                       "size":  62767,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/f0e2ad0e7329088e145f4582af40ab3f2fcc2d155e9fa7b7220a4450ff042a7b.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/Mekanism-Community-Edition-1.7.10-9.10.51-ALL.jar",
+                       "sha256":  "e633040d618ca3e747d1aa305f92534bb80d5ff5f5372398f30f8456af811dd9",
+                       "size":  20728270,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/e633040d618ca3e747d1aa305f92534bb80d5ff5f5372398f30f8456af811dd9.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/Neat+1.0-1.jar",
+                       "sha256":  "40431f50a6dd02164a14e05f1422ead34e5a7f54a44f7feff475c4334a1be278",
+                       "size":  10339,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/40431f50a6dd02164a14e05f1422ead34e5a7f54a44f7feff475c4334a1be278.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/NotEnoughItems-1.7.10-1.0.5.120-universal.jar",
+                       "sha256":  "3ebbc2f82b61812aa158375005a47da4d450bec870860fcbf015a64de74cde1c",
+                       "size":  513136,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/3ebbc2f82b61812aa158375005a47da4d450bec870860fcbf015a64de74cde1c.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/OreExcavation-1.1.134.jar",
+                       "sha256":  "1940b52395c167ab723f0fa12b679047435637c81b220ef2a115cec65ff5b69f",
+                       "size":  179454,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/1940b52395c167ab723f0fa12b679047435637c81b220ef2a115cec65ff5b69f.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/Waila-1.5.10_1.7.10.jar",
+                       "sha256":  "44423d7c43bde9274e1dbc1b00d6bd14ec7cb2572326eeefa9c6dd6fab47930b",
+                       "size":  544821,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/44423d7c43bde9274e1dbc1b00d6bd14ec7cb2572326eeefa9c6dd6fab47930b.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/Wawla-1.0.5.120.jar",
+                       "sha256":  "7dd1a08c97a7b453eb761a75006f56e6acfa841d3eb723792f0ee5710bff5829",
+                       "size":  73037,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/7dd1a08c97a7b453eb761a75006f56e6acfa841d3eb723792f0ee5710bff5829.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/Xaeros_Minimap_21.10.44_Forge_1.7.10.jar",
+                       "sha256":  "c62e38b956d2b8aec0ccf1e8a7cbeb867520bfcb3eb1d5d427dd4571dce0d769",
+                       "size":  755729,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/c62e38b956d2b8aec0ccf1e8a7cbeb867520bfcb3eb1d5d427dd4571dce0d769.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/XaerosWorldMap_1.14.1.33_Forge_1.7.10.jar",
+                       "sha256":  "d6912e46cffe0f2b9de810265fe17125d5f17f560c10dbba013b2254c35e179d",
+                       "size":  429095,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/d6912e46cffe0f2b9de810265fe17125d5f17f560c10dbba013b2254c35e179d.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/zume-1.2.2.jar",
+                       "sha256":  "c33b99e8976dfeb0aeb1afcc2ad8e65c7310532ae5ccc38c75317d672dc95e6f",
+                       "size":  99445,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/c33b99e8976dfeb0aeb1afcc2ad8e65c7310532ae5ccc38c75317d672dc95e6f.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "zip",
+                       "path":  ".",
+                       "sha256":  "a4f35532c4b2a41f19cae6010ea734c57e66e16e75f7a7cbe3888ecb641c2e7f",
+                       "size":  184465,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/a4f35532c4b2a41f19cae6010ea734c57e66e16e75f7a7cbe3888ecb641c2e7f.zip",
+                       "side":  "both",
+                       "onConflict":  "overwrite",
+                       "note":  "119 файлов: config/, скрипты, ганпаки"
+                   },
+                   {
+                       "kind":  "zip",
+                       "path":  ".",
+                       "sha256":  "68944762e82600121779379bb9691bbd370b167f5c6f296c05e752e76557d808",
+                       "size":  1591,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/68944762e82600121779379bb9691bbd370b167f5c6f296c05e752e76557d808.zip",
+                       "side":  "both",
+                       "onConflict":  "keep",
+                       "note":  "options.txt и личные настройки: ставятся только если файла нет"
+                   }
+               ],
+    "optional":  [
+
+                 ],
+    "notes":  "Собрано из живого профиля. Версии модов зафиксированы по sha256."
+}
