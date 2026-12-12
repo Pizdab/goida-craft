@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "updatedAt":  "2026-12-12T16:57:11Z",
+    "updatedAt":  "2026-12-12T17:08:49Z",
     "packs":  [
                   {
                       "id":  "main",
@@ -9,7 +9,14 @@
                       "version":  "2026.12.12-2",
                       "manifest":  "packs/main/2026.12.12-2/manifest.json",
                       "minLauncher":  "0.1.0",
-                      "channel":  "stable"
+                      "channel":  "stable",
+                      "mc":  "1.20.1",
+                      "forge":  "47.4.18",
+                      "javaMajor":  17,
+                      "serverHost":  "nasral.sahur.win",
+                      "serverPort":  25565,
+                      "background":  "assets/backgrounds/main.png",
+                      "gameDir":  "%APPDATA%\\GoidaCraft\\instances\\main"
                   },
                   {
                       "id":  "legacy",
@@ -18,7 +25,14 @@
                       "version":  "2026.12.12-2",
                       "manifest":  "packs/legacy/2026.12.12-2/manifest.json",
                       "minLauncher":  "0.1.0",
-                      "channel":  "stable"
+                      "channel":  "stable",
+                      "mc":  "1.12.2",
+                      "forge":  "14.23.5.2864",
+                      "javaMajor":  8,
+                      "serverHost":  "",
+                      "serverPort":  25565,
+                      "background":  "assets/backgrounds/legacy.png",
+                      "gameDir":  "%APPDATA%\\GoidaCraft\\instances\\legacy"
                   },
                   {
                       "id":  "hbm",
@@ -27,7 +41,14 @@
                       "version":  "2026.12.12-2",
                       "manifest":  "packs/hbm/2026.12.12-2/manifest.json",
                       "minLauncher":  "0.1.0",
-                      "channel":  "stable"
+                      "channel":  "stable",
+                      "mc":  "1.7.10",
+                      "forge":  "10.13.4.1614",
+                      "javaMajor":  8,
+                      "serverHost":  "",
+                      "serverPort":  25565,
+                      "background":  "assets/backgrounds/hbm.png",
+                      "gameDir":  "%APPDATA%\\GoidaCraft\\instances\\hbm"
                   }
               ]
 }
