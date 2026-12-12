@@ -1,13 +1,13 @@
 {
     "schema":  1,
-    "updatedAt":  "2026-12-10T22:10:14Z",
+    "updatedAt":  "2026-12-12T16:07:14Z",
     "packs":  [
                   {
                       "id":  "main",
                       "name":  "Основная",
                       "description":  "Пвп сборка на 1.20.1",
-                      "version":  "2026.12.11-2",
-                      "manifest":  "packs/main/2026.12.11-2/manifest.json",
+                      "version":  "2026.12.12-1",
+                      "manifest":  "packs/main/2026.12.12-1/manifest.json",
                       "minLauncher":  "0.1.0",
                       "channel":  "stable"
                   },
@@ -15,8 +15,17 @@
                       "id":  "legacy",
                       "name":  "Ehbs 1.12.2",
                       "description":  "Тяжёлая техно сборка основанная на HBM, Ae2 и других",
-                      "version":  "2026.12.11-2",
-                      "manifest":  "packs/legacy/2026.12.11-2/manifest.json",
+                      "version":  "2026.12.12-1",
+                      "manifest":  "packs/legacy/2026.12.12-1/manifest.json",
+                      "minLauncher":  "0.1.0",
+                      "channel":  "stable"
+                  },
+                  {
+                      "id":  "hbm",
+                      "name":  "HBM 328",
+                      "description":  "HBM Nuclear Tech и Mekanism Community Edition на 1.7.10, 17 модов",
+                      "version":  "2026.12.12-1",
+                      "manifest":  "packs/hbm/2026.12.12-1/manifest.json",
                       "minLauncher":  "0.1.0",
                       "channel":  "stable"
                   }
