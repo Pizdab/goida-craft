@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "updatedAt":  "2026-12-13T19:08:40Z",
+    "updatedAt":  "2026-12-13T22:24:33Z",
     "packs":  [
                   {
                       "id":  "main",
@@ -15,7 +15,7 @@
                       "javaMajor":  17,
                       "serverHost":  "nasral.sahur.win",
                       "serverPort":  25565,
-                      "background":  "assets/backgrounds/main.png",
+                      "background":  "https://Pizdab.github.io/goida-craft/assets/backgrounds/main.png",
                       "gameDir":  "%APPDATA%\\GoidaCraft\\instances\\main"
                   },
                   {
@@ -31,7 +31,7 @@
                       "javaMajor":  8,
                       "serverHost":  "",
                       "serverPort":  25565,
-                      "background":  "assets/backgrounds/legacy.png",
+                      "background":  "https://Pizdab.github.io/goida-craft/assets/backgrounds/legacy.png",
                       "gameDir":  "%APPDATA%\\GoidaCraft\\instances\\legacy"
                   },
                   {
@@ -47,7 +47,7 @@
                       "javaMajor":  8,
                       "serverHost":  "",
                       "serverPort":  25565,
-                      "background":  "assets/backgrounds/hbm.png",
+                      "background":  "https://Pizdab.github.io/goida-craft/assets/backgrounds/hbm.png",
                       "gameDir":  "%APPDATA%\\GoidaCraft\\instances\\hbm"
                   }
               ]

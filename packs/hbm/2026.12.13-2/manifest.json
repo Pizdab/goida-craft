@@ -196,9 +196,9 @@
                    {
                        "kind":  "zip",
                        "path":  ".",
-                       "sha256":  "19b390fac76941f98124654a63735532c51d1f2b7e779953af30934a3f1eaaba",
-                       "size":  184436,
-                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/19b390fac76941f98124654a63735532c51d1f2b7e779953af30934a3f1eaaba.zip",
+                       "sha256":  "de527b9b213eaa880eeabe0d22e1c8fdbbbf3e8a1d497a79ed6fde4171533d76",
+                       "size":  184575,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/de527b9b213eaa880eeabe0d22e1c8fdbbbf3e8a1d497a79ed6fde4171533d76.zip",
                        "side":  "both",
                        "onConflict":  "overwrite",
                        "note":  "119 файлов: config/, скрипты, ганпаки"
@@ -206,9 +206,9 @@
                    {
                        "kind":  "zip",
                        "path":  ".",
-                       "sha256":  "7e3e943d7ba14e20dc20ab1e8450cf700edb5884caf54958fae3b2ac925d329e",
+                       "sha256":  "76b7b4467e2c1730dfd6a76929aeea45466ef8bc6362a6cb8dac53634983a849",
                        "size":  1590,
-                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/7e3e943d7ba14e20dc20ab1e8450cf700edb5884caf54958fae3b2ac925d329e.zip",
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/76b7b4467e2c1730dfd6a76929aeea45466ef8bc6362a6cb8dac53634983a849.zip",
                        "side":  "both",
                        "onConflict":  "keep",
                        "note":  "options.txt и личные настройки: ставятся только если файла нет"
