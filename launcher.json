@@ -1,7 +1,7 @@
 {
-    "version":  "0.2.1",
-    "url":  "https://github.com/Pizdab/goida-craft/releases/download/launcher-v0.2.1/GoidaCraft-0.2.1.zip",
-    "sha256":  "0442ceece9ff3e0dfc09d15ff5f9199edb654ceba3bc4995d33edde5ffd610cf",
-    "size":  67066173,
+    "version":  "0.2.2",
+    "url":  "https://github.com/Pizdab/goida-craft/releases/download/launcher-v0.2.2/GoidaCraft-0.2.2.zip",
+    "sha256":  "e0c7a74588311a52b5ded05a0dbe0b7ce663d6f49ad99660d75b00e58c417ce7",
+    "size":  67285784,
     "notes":  "Самообновление: лаунчер скачает zip, проверит sha256 и заменит файлы при выходе."
 }
