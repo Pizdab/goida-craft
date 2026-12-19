@@ -1,0 +1,282 @@
+{
+    "schema":  1,
+    "id":  "vanilla-server",
+    "name":  "Ванильный сервер",
+    "version":  "2026.12.20-1",
+    "mc":  "26.2",
+    "loader":  {
+                   "type":  "fabric",
+                   "version":  "0.20.1"
+               },
+    "java":  {
+                 "major":  25,
+                 "args":  [
+                              "-XX:+UseG1GC",
+                              "-Dfile.encoding=UTF-8"
+                          ]
+             },
+    "memory":  {
+                   "minMb":  4096,
+                   "defaultMb":  6144,
+                   "maxMb":  12288
+               },
+    "server":  null,
+    "layers":  [
+                   {
+                       "kind":  "file",
+                       "path":  "mods/ActionBarInfo-fabric-2.0.0-alpha.3.2+mc26.2.jar",
+                       "sha256":  "70319742f4d976e455462804a493cc2ace464557e745e3870af911160fda084f",
+                       "size":  119605,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/70319742f4d976e455462804a493cc2ace464557e745e3870af911160fda084f.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/AlinLib-fabric-2.1.0+mc26.2.jar",
+                       "sha256":  "9f112ec1e41a72028f233e65a356e34d598cbe8aff739a6afffb2c4089a04001",
+                       "size":  561810,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/9f112ec1e41a72028f233e65a356e34d598cbe8aff739a6afffb2c4089a04001.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/appleskin-fabric-mc26.2-3.0.10.jar",
+                       "sha256":  "e92f4d28973aec7ba9dbbfa74d163a1fadab0288fb3482247eb443cf03aa2178",
+                       "size":  181627,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/e92f4d28973aec7ba9dbbfa74d163a1fadab0288fb3482247eb443cf03aa2178.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/BetterF3-19.0.1-Fabric-26.2.jar",
+                       "sha256":  "18f3a65029d4fcbffa3acae357f233af808ca602106a3213b27d956d60f5436e",
+                       "size":  719166,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/18f3a65029d4fcbffa3acae357f233af808ca602106a3213b27d956d60f5436e.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/bobby-5.2.15+mc26.2.jar",
+                       "sha256":  "02723bb3322bb45c5f75b1d83b3708ebf0fd59d1717076c9892dd22b0f1c69b8",
+                       "size":  867357,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/02723bb3322bb45c5f75b1d83b3708ebf0fd59d1717076c9892dd22b0f1c69b8.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/chat_heads-1.3.3-fabric-26.1.jar",
+                       "sha256":  "7b4a0a46dd20aa4681dbd6affa35ad6ddd575386f4badecd487481b137437d8e",
+                       "size":  98565,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/7b4a0a46dd20aa4681dbd6affa35ad6ddd575386f4badecd487481b137437d8e.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/cloth-config-26.2.155.jar",
+                       "sha256":  "def4be7639cd66704f7e304d658ea0f6bf490fb4a6eaa2dbf18ec2c3999d6349",
+                       "size":  1135186,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/def4be7639cd66704f7e304d658ea0f6bf490fb4a6eaa2dbf18ec2c3999d6349.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/collective-26.2.0-8.67.jar",
+                       "sha256":  "c459f319cd67b1c512f1f2216190516dcf2da678f6df96f54ef58f230e937e18",
+                       "size":  1333274,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/c459f319cd67b1c512f1f2216190516dcf2da678f6df96f54ef58f230e937e18.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/CustomSkinLoader_Universal-15.1.jar",
+                       "sha256":  "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+                       "size":  222917,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/fabric-api-0.161.1+26.2.jar",
+                       "sha256":  "5bd61be5aa37c9e6849813a2c880a717d5f283ea0aa4053cd3d087fc3f326099",
+                       "size":  2574576,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/5bd61be5aa37c9e6849813a2c880a717d5f283ea0aa4053cd3d087fc3f326099.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/fastquit-3.1.5+mc26.2.jar",
+                       "sha256":  "f18490dfd6c52f9abf4cbf06e0228269425acb42a8b75dd29cd26c574aac47a4",
+                       "size":  63310,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/f18490dfd6c52f9abf4cbf06e0228269425acb42a8b75dd29cd26c574aac47a4.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/fullbrightnesstoggle-26.2.0-4.9.jar",
+                       "sha256":  "8506448b683f04b5f9201a244fc4929aa89f3ebee61fb236c2798988b9744978",
+                       "size":  42649,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/8506448b683f04b5f9201a244fc4929aa89f3ebee61fb236c2798988b9744978.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/itemscroller-fabric-26.2-0.32.2.jar",
+                       "sha256":  "ea42343cf128a36c10dd74c0b5bfd4b60811f55608e8a4d2451ed6272580b009",
+                       "size":  222515,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/ea42343cf128a36c10dd74c0b5bfd4b60811f55608e8a4d2451ed6272580b009.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/litematica-fabric-26.2-0.28.9.jar",
+                       "sha256":  "731ce58645d8da92a3c06ddd7b3878d7a194ed24c485ea4ef35de8603617ccee",
+                       "size":  1978800,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/731ce58645d8da92a3c06ddd7b3878d7a194ed24c485ea4ef35de8603617ccee.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/lithium-fabric-0.25.3+mc26.2.jar",
+                       "sha256":  "fdde92e238e8075f89ad7f701f2a3d5854af88ba9a67657184a4407b104ac563",
+                       "size":  912850,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/fdde92e238e8075f89ad7f701f2a3d5854af88ba9a67657184a4407b104ac563.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/malilib-fabric-26.2-0.29.7.jar",
+                       "sha256":  "d07a75c8d418d5867194fe0dc3056428bfa1509710d34bd7108d63b5b5fb9eef",
+                       "size":  2091776,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/d07a75c8d418d5867194fe0dc3056428bfa1509710d34bd7108d63b5b5fb9eef.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/map-in-slot-3.5.0.jar",
+                       "sha256":  "ce3e503292e7e947e287b4e89725a50fc4283ff8ce7f4828d093d752807a1992",
+                       "size":  19070,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/ce3e503292e7e947e287b4e89725a50fc4283ff8ce7f4828d093d752807a1992.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/modmenu-20.0.5.jar",
+                       "sha256":  "a482d03ff55b5f6ef1b1a4ded02f76fe9dacf9d635eecfe82a6616e992e91351",
+                       "size":  858928,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/a482d03ff55b5f6ef1b1a4ded02f76fe9dacf9d635eecfe82a6616e992e91351.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/NoChatReports-FABRIC-MC26.2-v2.20.5.jar",
+                       "sha256":  "6eaa1e41ccfbb5ef6acbb5baae40376be76c8c318fcdb574e1ef2077492a9b0a",
+                       "size":  226061,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/6eaa1e41ccfbb5ef6acbb5baae40376be76c8c318fcdb574e1ef2077492a9b0a.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/ok_zoomer-18.0.0-beta.4.jar",
+                       "sha256":  "434c18bfaedf407a9bbce1b9fab6517c7f06c33253f9e9fe5e41f141b791e71f",
+                       "size":  228500,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/434c18bfaedf407a9bbce1b9fab6517c7f06c33253f9e9fe5e41f141b791e71f.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/placeholder-api-3.1.0-beta.1+26.2.jar",
+                       "sha256":  "c2ca2b5c397a0c198a32e7af68d2d0a011bc2c7baeae5cffd3996efd65c5069e",
+                       "size":  254973,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/c2ca2b5c397a0c198a32e7af68d2d0a011bc2c7baeae5cffd3996efd65c5069e.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/shulkerboxtooltip-fabric-5.4.3+26.2.jar",
+                       "sha256":  "d27f00e2fd4ba5c8bbe408807e003821e849f910cafa3928d00cc0f49778cc0c",
+                       "size":  424763,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/d27f00e2fd4ba5c8bbe408807e003821e849f910cafa3928d00cc0f49778cc0c.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/sodium-extra-fabric-0.9.2+mc26.2.jar",
+                       "sha256":  "b95f60710db2e54067f384b431bd79ca1de33aff87afccc5b88df3fd501d5c40",
+                       "size":  482614,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/b95f60710db2e54067f384b431bd79ca1de33aff87afccc5b88df3fd501d5c40.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/sodium-fabric-0.9.2+mc26.2.jar",
+                       "sha256":  "16a5e91db49750f8c046ecca3b8f2af5a28ea6f9b6581b42f123ca8fda20864f",
+                       "size":  1885572,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/16a5e91db49750f8c046ecca3b8f2af5a28ea6f9b6581b42f123ca8fda20864f.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/voicechat-fabric-2.6.22+26.2.jar",
+                       "sha256":  "1b6a8c6c41d6d7edaa10543ac623a70b0c60f22f34567969b6999c345aa277b2",
+                       "size":  5576838,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/1b6a8c6c41d6d7edaa10543ac623a70b0c60f22f34567969b6999c345aa277b2.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/voxy-0.2.19-beta.jar",
+                       "sha256":  "a06e4d93db88dc22d6cde6dfe1e58d8428ae271d1f432bbb430735336f4b5c12",
+                       "size":  12662161,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/a06e4d93db88dc22d6cde6dfe1e58d8428ae271d1f432bbb430735336f4b5c12.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/worldedit-mod-7.4.5.jar",
+                       "sha256":  "d2a7295379eba61474128e907554dad875e1d71d22f65753759307053bd28201",
+                       "size":  5154613,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/d2a7295379eba61474128e907554dad875e1d71d22f65753759307053bd28201.jar",
+                       "side":  "both"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/xaerominimap-fabric-26.2-26.6.3.jar",
+                       "sha256":  "9ac417602a5bc4250830f7ac15020f78c5ab57f9c3ef360e8eac835a6166da76",
+                       "size":  2225165,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/9ac417602a5bc4250830f7ac15020f78c5ab57f9c3ef360e8eac835a6166da76.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "file",
+                       "path":  "mods/xaeroworldmap-fabric-26.2-1.47.3.jar",
+                       "sha256":  "5bd2808ffb72632c1142f997a95c22f48afc97274c408f5ff8c2490b3ebd08b4",
+                       "size":  1484670,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/5bd2808ffb72632c1142f997a95c22f48afc97274c408f5ff8c2490b3ebd08b4.jar",
+                       "side":  "client"
+                   },
+                   {
+                       "kind":  "zip",
+                       "path":  ".",
+                       "sha256":  "07d8f7874c331456ed5d0bc035f8fc671caa60387c0c3ea2944a8b412fcb5d9f",
+                       "size":  461437,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/07d8f7874c331456ed5d0bc035f8fc671caa60387c0c3ea2944a8b412fcb5d9f.zip",
+                       "side":  "both",
+                       "onConflict":  "overwrite",
+                       "note":  "199 файлов: config/, скрипты, ганпаки"
+                   },
+                   {
+                       "kind":  "zip",
+                       "path":  ".",
+                       "sha256":  "000e4ddfad758b59775b60eb1cf6aaced083de0d9398fd017379f26fca9c2e45",
+                       "size":  2652,
+                       "url":  "https://github.com/Pizdab/goida-craft/releases/download/blobs/000e4ddfad758b59775b60eb1cf6aaced083de0d9398fd017379f26fca9c2e45.zip",
+                       "side":  "both",
+                       "onConflict":  "keep",
+                       "note":  "options.txt и личные настройки: ставятся только если файла нет"
+                   }
+               ],
+    "optional":  [
+
+                 ],
+    "notes":  "Собрано из живого профиля. Версии модов зафиксированы по sha256."
+}
